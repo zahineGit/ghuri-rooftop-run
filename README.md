@@ -2,7 +2,9 @@
 
 A 3D endless runner for the browser, set on the rooftops of Old Dhaka at sunset. A kid chases a runaway kite across the rooftops: running, vaulting walls, climbing ledges, wall-running across wide gaps and riding the Kite Wind.
 
-**Play:** open this repository's GitHub Pages link (Settings → Pages), on desktop or phone.
+**▶ [Play it in your browser](https://zahinegit.github.io/ghuri-rooftop-run/)** on desktop or phone.
+
+**Source code:** [zahineGit/ghuri-rooftop-run-unity](https://github.com/zahineGit/ghuri-rooftop-run-unity)
 
 ## Controls
 
@@ -22,6 +24,6 @@ A 3D endless runner for the browser, set on the rooftops of Old Dhaka at sunset.
 - Art: concept images and textures generated with Gemini and Tripo, 3D models generated with Tripo, custom URP shaders with normal maps, sunset shadows and a weathering layer.
 - Code written with Claude (Anthropic) in Claude Code from the game design document.
 
-This repository holds the playable web build only.
+This repository holds the playable web build only. The Unity project, with screenshots and a full write-up, is in [ghuri-rooftop-run-unity](https://github.com/zahineGit/ghuri-rooftop-run-unity).
 
 Design: Zahine Abdullah.
