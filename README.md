@@ -2,7 +2,9 @@
 
 A 3D endless runner for the browser, set on the rooftops of Old Dhaka at sunset. A kid chases a runaway kite across the rooftops: running, vaulting walls, climbing ledges, wall-running across wide gaps and riding the Kite Wind.
 
-**▶ [Play it in your browser](https://zahinegit.github.io/ghuri-rooftop-run/)** on desktop or phone.
+**▶ [Play it in your browser](https://zahinegit.github.io/ghuri-rooftop-run/)** on desktop or phone, or on **[itch.io](https://zahine.itch.io/ghuri-rooftop-run)**.
+
+**▶ [Try the playable ad](https://zahinegit.github.io/ghuri-rooftop-run/playable/)**: a 25-second interactive ad built with three.js, one 1.4 MB HTML file per ad network.
 
 **Source code:** [zahineGit/ghuri-rooftop-run-unity](https://github.com/zahineGit/ghuri-rooftop-run-unity)
 
@@ -10,10 +12,10 @@ A 3D endless runner for the browser, set on the rooftops of Old Dhaka at sunset.
 
 | Action | Touch | Keyboard |
 |---|---|---|
-| Change lane | Swipe left / right, or the arrow buttons | A / D or ← / → |
-| Jump (also vault, climb, wall run) | Swipe up, or the jump button | W, ↑ or Space |
-| Slide | Swipe down, or the slide button | S or ↓ |
-| Glide (during Kite Wind) | Hold jump | Hold Space |
+| Change lane | Swipe left / right | A / D or ← / → |
+| Jump (also vault, climb, wall run) | Swipe up | W, ↑ or Space |
+| Slide | Swipe down | S or ↓ |
+| Glide (during Kite Wind) | Swipe up, then hold | Hold Space |
 | Pause | Pause button | Esc or P |
 
 ## About
@@ -24,6 +26,6 @@ A 3D endless runner for the browser, set on the rooftops of Old Dhaka at sunset.
 - Art: concept images and textures generated with Gemini and Tripo, 3D models generated with Tripo, custom URP shaders with normal maps, sunset shadows and a weathering layer.
 - Code written with Claude (Anthropic) in Claude Code from the game design document.
 
-This repository holds the playable web build only. The Unity project, with screenshots and a full write-up, is in [ghuri-rooftop-run-unity](https://github.com/zahineGit/ghuri-rooftop-run-unity).
+This repository holds the playable web build and the playable ad only. The Unity project, the ad's source, screenshots and a full write-up are in [ghuri-rooftop-run-unity](https://github.com/zahineGit/ghuri-rooftop-run-unity).
 
 Design: Zahine Abdullah.
